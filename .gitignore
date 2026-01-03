@@ -1,0 +1,5 @@
+/vendor
+.env
+debug_output.txt
+.DS_Store
+Thumbs.db
